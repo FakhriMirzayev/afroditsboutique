@@ -1,0 +1,11 @@
+{
+    "name": "Afrodit's Bouquet",
+    "short_name": "Afrodit's Bouquet",
+    "icons": [
+        { "src": "/images/brand/icon-192.png", "sizes": "192x192", "type": "image/png" },
+        { "src": "/images/brand/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    ],
+    "theme_color": "#F4F1EA",
+    "background_color": "#F4F1EA",
+    "display": "standalone"
+}

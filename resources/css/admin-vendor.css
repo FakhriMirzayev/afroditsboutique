@@ -1,0 +1,10 @@
+/*
+ * Fonts and icons for the admin panel, served from this site (no CDN).
+ * The admin's own styles are in public/css/admin.css and public/css/crm.css.
+ */
+@import '@fontsource/playfair-display/400.css';
+@import '@fontsource/playfair-display/500.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@tabler/icons-webfont/dist/tabler-icons.min.css';
